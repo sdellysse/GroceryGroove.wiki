@@ -27,7 +27,7 @@ Welcome to the GroceryGroove wiki!
 
 ### Categories
 - ~~Get Category Names~~
-- Get Category Infos
+- ~~Get Category Infos~~
 
 ### Quantity Types
 - ~~Get Quantity Types~~
