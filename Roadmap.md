@@ -3,7 +3,11 @@ Welcome to the GroceryGroove wiki!
 ## API v1.0 Goals
 ### Users
 - ~~Create User~~
+  - ~~By Email~~
+  - ~~By DeviceID~~
 - ~~Secure Login~~
+  - ~~By Email & Password~~
+  - ~~By DeviceID~~
 - Invite New User to Household
 
 ### Grocery Lists
