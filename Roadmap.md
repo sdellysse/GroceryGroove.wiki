@@ -26,7 +26,8 @@ Welcome to the GroceryGroove wiki!
 - Display who added item ???
 
 ### Categories
-- ~~Get Categories~~
+- ~~Get Category Names~~
+- Get Category Infos
 
 ### Quantity Types
 - ~~Get Quantity Types~~
