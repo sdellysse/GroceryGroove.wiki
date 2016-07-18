@@ -28,9 +28,11 @@ Welcome to the GroceryGroove wiki!
 ### Categories
 - ~~Get Category Names~~
 - ~~Get Category Infos~~
+- Add Categories
 
 ### Quantity Types
-- ~~Get Quantity Types~~
+- Get Quantity Types
+- Add Categories
 
 ### Household
 - Get Household Name
