@@ -9,6 +9,7 @@ Welcome to the GroceryGroove wiki!
   - ~~By Email & Password~~
   - ~~By DeviceID~~
 - Invite New User to Household
+- Convert User from DeviceID Account to Full Account (Email)
 
 ### Grocery Lists
 - ~~Create Grocery List~~
@@ -36,6 +37,8 @@ Welcome to the GroceryGroove wiki!
 
 ### Household
 - Get Household Name
+- Set Household Administrator
+- Remove User from Household
 
 ### Client/API Goals
 - Real time synchronization
