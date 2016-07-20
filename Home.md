@@ -32,7 +32,7 @@ Welcome to the GroceryGroove wiki!
 - ~~Add Categories~~
 
 ### Quantity Types
-- Get Quantity Types
+- ~~Get Quantity Types~~
 - Add Quantity Types
 
 ### Household
