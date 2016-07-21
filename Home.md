@@ -29,8 +29,7 @@ Welcome to the GroceryGroove wiki!
   - Checked
 - Check Item
 - Remove Item from list
-- Suggested Item Autocomplete
-- Display who added item ???
+- Suggested Item Name Autocomplete
 
 ### Categories
 - ~~Get Category Names~~
