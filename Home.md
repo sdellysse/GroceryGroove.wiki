@@ -38,7 +38,7 @@ Welcome to the GroceryGroove wiki!
 ### Household
 - Get Household Name
 - Set Household Administrator
-- Get Users Within Household
+- ~~Get Users Within Household~~
 - Remove User from Household
 
 ### Client/API Goals
