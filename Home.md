@@ -20,6 +20,7 @@ Welcome to the GroceryGroove wiki!
 - Add Item
 - Categorize Item
 - Add Item to Grocery List
+- Update Item in Grocery List
 - Get Items on List and Relevant Info
   - Item Name
   - Category
