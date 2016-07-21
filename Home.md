@@ -20,7 +20,13 @@ Welcome to the GroceryGroove wiki!
 - Add Item
 - Categorize Item
 - Add Item to Grocery List
-- Get Items on List
+- Get Items on List and Relevant Info
+  - Item Name
+  - Category
+  - Qty
+  - Qty Type
+  - Who Added
+  - Checked
 - Check Item
 - Remove Item from list
 - Suggested Item Autocomplete
