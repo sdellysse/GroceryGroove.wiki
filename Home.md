@@ -33,7 +33,7 @@ Welcome to the GroceryGroove wiki!
 
 ### Quantity Types
 - ~~Get Quantity Types~~
-- Add Quantity Types
+- ~~Add Quantity Types~~
 
 ### Household
 - Get Household Name
