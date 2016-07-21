@@ -40,7 +40,7 @@ Welcome to the GroceryGroove wiki!
 - ~~Get Quantity Types~~
 - ~~Add Quantity Types~~
 
-### Household
+### Households
 - ~~Get Household Info~~
 - ~~Get Users Within Household~~
 - Set Household Administrator
