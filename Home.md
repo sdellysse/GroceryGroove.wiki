@@ -36,7 +36,7 @@ Welcome to the GroceryGroove wiki!
 - ~~Add Quantity Types~~
 
 ### Household
-- Get Household Name
+- Get Household Info
 - Set Household Administrator
 - ~~Get Users Within Household~~
 - Remove User from Household
