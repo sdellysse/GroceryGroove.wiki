@@ -1,5 +1,3 @@
-# Mobile Clients Strategies
-
 ## Client Side
 * React-Native
 * [React Native Material Kit](https://github.com/xinthink/react-native-material-kit)
