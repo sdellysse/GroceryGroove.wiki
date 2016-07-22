@@ -12,8 +12,8 @@ Welcome to the GroceryGroove wiki!
 - Convert User from DeviceID Account to Full Account (Email)
 
 ### Grocery Lists
-- Create Grocery List
-- Get Grocery List (singular)
+- ~~Create Grocery List~~
+- ~~Get Grocery List (singular)~~
 - ~~Get Grocery Lists (plural)~~
 
 ### Items
