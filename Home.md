@@ -9,7 +9,7 @@ Welcome to the GroceryGroove wiki!
   - ~~By Email & Password~~
   - ~~By DeviceID~~
 - Invite New User to Household
-- Convert User from DeviceID Account to Full Account (Email)
+- ~~Convert User from DeviceID Account to Full Account (Email)~~
 
 ### Grocery Lists
 - ~~Create Grocery List~~
