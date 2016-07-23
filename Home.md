@@ -8,7 +8,7 @@ Welcome to the GroceryGroove wiki!
 - ~~Secure Login~~
   - ~~By Email & Password~~
   - ~~By DeviceID~~
-- Get Households that User is part of
+- ~~Get Households that User is part of~~
 - Invite New User to Household
 - ~~Convert User from DeviceID Account to Full Account (Email)~~
 
