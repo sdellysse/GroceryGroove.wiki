@@ -16,21 +16,21 @@ Welcome to the GroceryGroove wiki!
 - ~~Create Grocery List~~
 - ~~Get Grocery List (singular)~~
 - ~~Get Grocery Lists (plural)~~
-
-### Items
-- Add Item
-- Categorize Item
 - Add Item to Grocery List
 - Update Item in Grocery List
-- Get Items on List and Relevant Info
+- Get Items on Grocery List and Relevant Info
   - Item Name
   - Category
   - Qty
   - Qty Type
   - Who Added
   - Checked
-- Check Item
-- Remove Item from list
+- Check Grocery List Item
+- Remove Grocery List Item
+
+### Items
+- Add Item
+- Categorize Item
 - Suggested Item Name Autocomplete
 
 ### Categories
