@@ -47,7 +47,7 @@ Welcome to the GroceryGroove wiki!
 - ~~Get Users Within Household~~
 - ~~Set Household Administrator~~
 - ~~Remove User from Household~~
-- Existing User Create New Household
+- ~~Existing User Create New Household~~
 
 ### Client/API Goals
 - Real time synchronization
