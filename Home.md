@@ -45,7 +45,7 @@ Welcome to the GroceryGroove wiki!
 ### Households
 - ~~Get Household Info~~
 - ~~Get Users Within Household~~
-- Set Household Administrator
+- ~~Set Household Administrator~~
 - ~~Remove User from Household~~
 - Existing User Create New Household
 
