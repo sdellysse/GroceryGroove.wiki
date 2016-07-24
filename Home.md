@@ -29,7 +29,7 @@ Welcome to the GroceryGroove wiki!
 - Remove Grocery List Item
 
 ### Items
-- Add Item
+- ~~Add Item~~
 - Categorize Item
 - Suggested Item Name Autocomplete
 
