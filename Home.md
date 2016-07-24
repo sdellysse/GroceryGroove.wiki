@@ -30,7 +30,7 @@ Welcome to the GroceryGroove wiki!
 
 ### Items
 - ~~Add Item~~
-- Categorize Item
+  - ~~And Categorize It~~
 - Suggested Item Name Autocomplete
 
 ### Categories
