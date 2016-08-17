@@ -16,7 +16,7 @@ Welcome to the GroceryGroove wiki!
 - ~~Create Grocery List~~
 - ~~Get Grocery List (singular)~~
 - ~~Get Grocery Lists (plural)~~
-- Add Item to Grocery List
+- ~~Add Item to Grocery List~~
 - Update Item in Grocery List
 - Get Items on Grocery List and Relevant Info
   - Item Name
