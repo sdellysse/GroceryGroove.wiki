@@ -1,3 +1,6 @@
 # Writable CTEs Not Working Correctly
 Something is up with our writeable CTEs. I think maybe we have a fundamental misunderstanding of how they work or something along those lines. For example, [create-user-and-household-by-email](https://github.com/grocerygroove/GroceryGroove/blob/master/apps/api/src/db/queries/users/create-user-and-household-by-email.sql) query doesn't fully work, it will create the user, household, and household_users records but will not update the household record to set the created_by_id or household_admin. The next query in that script never updates anything either because nothing is returned from the last CTE. Look at the following query output. It appears that (after tying onto the end of the CTEs), the household has not been created, yet the following query shows it's there. Don't think this could be a timing issue or anything, that's why i'm mentioning, I don't think the writable CTEs always work the way we think they do.
 ![DB Example](http://i.imgur.com/lwHMJn2.png)
+
+# Koa-Cors Working...Kinda
+I got the Access-Control-Allow-Origin Cors stuff working but i'm confused as to why it worked the way I did it but not the standard middleware way I tried first. Maybe you have some insight into that? [File I'm Referencing](https://github.com/grocerygroove/GroceryGroove/blob/master/apps/api/src/server/create-callback.js)
