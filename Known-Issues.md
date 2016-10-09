@@ -3,4 +3,4 @@ Something is up with our writeable CTEs. I think maybe we have a fundamental mis
 ![DB Example](http://i.imgur.com/lwHMJn2.png)
 
 # Koa-Cors Working...Kinda
-I got the Access-Control-Allow-Origin Cors stuff working but i'm confused as to why it worked the way I did it but not the standard middleware way I tried first. Maybe you have some insight into that? [File I'm Referencing](https://github.com/grocerygroove/GroceryGroove/blob/master/apps/api/src/server/create-callback.js)
+I got the Access-Control-Allow-Origin Cors stuff working but i'm confused as to why it worked the way I did it, but not the standard middleware way I tried first. Maybe you have some insight into that? [File I'm Referencing](https://github.com/grocerygroove/GroceryGroove/blob/master/apps/api/src/server/create-callback.js)
